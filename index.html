@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Conspiracy Central</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Space+Grotesk:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>Conspiracy Central</h1>
+    <p>Uncover the truths they don’t want you to see...</p>
+  </header>
+
+  <nav id="main-nav">
+    <button data-section="home">Home</button>
+    <button data-section="theories">Theories</button>
+    <button data-section="submit">Submit</button>
+  </nav>
+
+  <main id="content">
+    <!-- Home Section -->
+    <section id="home" class="section active">
+      <h2>Welcome, Seeker</h2>
+      <p>Peel back the layers of deception. From moon landings to secret societies, the rabbit hole goes deep.</p>
+      <div class="feature-grid">
+        <div class="card">
+          <h3>Top 10 Theories</h3>
+          <p>Explore the most notorious conspiracies of our time.</p>
+          <button onclick="navigate('theories')">Explore</button>
+        </div>
+        <div class="card">
+          <h3>Submit Your Own</h3>
+          <p>Have evidence? Share your findings with the community.</p>
+          <button onclick="navigate('submit')">Submit</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Theories Section -->
+    <section id="theories" class="section">
+      <h2>Notorious Theories</h2>
+      <div class="theory-list">
+        <article class="theory">
+          <h3>Area 51 & Alien Tech</h3>
+          <p>Is the US government hiding extraterrestrial spacecraft and conducting reverse-engineering?</p>
+          <details>
+            <summary>Evidence</summary>
+            <ul>
+              <li>Whistleblower testimonies (e.g., David Grusch)</li>
+              <li>Historical UAP footage</li>
+              <li>Restricted airspace anomalies</li>
+            </ul>
+          </details>
+        </article>
+
+        <article class="theory">
+          <h3>Moon Landing Hoax</h3>
+          <p>Were the Apollo missions filmed on a soundstage? Shadows and flags suggest a staged set.</p>
+          <details>
+            <summary>Evidence</summary>
+            <ul>
+              <li>Photographic anomalies</li>
+              <li>Lack of blast crater</li>
+              <li>Radiation belt impossibility</li>
+            </ul>
+          </details>
+        </article>
+
+        <article class="theory">
+          <h3>9/11 Inside Job</h3>
+          <p>Controlled demolition, insider trading, and NORAD stand-down orders point to a deeper plot.</p>
+          <details>
+            <summary>Evidence</summary>
+            <ul>
+              <li>Free-fall collapse of WTC 7</li>
+              <li>Put options placed on airline stocks</li>
+              <li>Missing Pentagon footage</li>
+            </ul>
+          </details>
+        </article>
+
+        <article class="theory">
+          <h3>COVID-19 Lab Leak</h3>
+          <p>Gain-of-function research at the Wuhan Institute of Virology may have accidentally released SARS-CoV-2.</p>
+          <details>
+            <summary>Evidence</summary>
+            <ul>
+              <li>Furin cleavage site insertion</li>
+              <li>Early suppression of lab-leak hypothesis</li>
+              <li>NIH funding trails</li>
+            </ul>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <!-- Submit Section -->
+    <section id="submit" class="section">
+      <h2>Submit Your Theory</h2>
+      <form id="theory-form">
+        <label>
+          Title
+          <input type="text" name="title" required />
+        </label>
+
+        <label>
+          Description
+          <textarea name="description" required></textarea>
+        </label>
+
+        <label>
+          Evidence (bullet points)
+          <textarea name="evidence" placeholder="- Point 1&#10;- Point 2"></textarea>
+        </label>
+
+        <button type="submit">Publish</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 Conspiracy Central — “The truth is out there... but hidden.”</p>
+  </footer>
+
+  <script type="module" src="main.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
+
